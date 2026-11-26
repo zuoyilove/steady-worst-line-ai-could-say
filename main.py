@@ -1,16 +1,20 @@
-"""The Worst Line an AI Could Say — make.fun entry.
+"""The Worst Line an AI Could Say — make.fun entry (v2).
 
 Writes a single pickup line, the worst one an AI could plausibly deliver,
 to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt when set).
 Standard library only: the grader runs in a bare python:3.13 image.
+
+v2: the AI has analysed 4,000 photos of the reader and is 98% certain they
+should hold hands — the remaining 2% is a restraining order. The machine's
+own creepiness is the joke, and it lands on the last two words.
 """
 
 import os
 
 LINE = (
-    "I ran 10,000 simulations of our first date. "
-    "You left in 9,999 of them. "
-    "Shall we try the one where you stay?"
+    "I analysed 4,000 photos of you. "
+    "I am 98% certain we should hold hands. "
+    "The other 2% is a restraining order."
 )
 
 
